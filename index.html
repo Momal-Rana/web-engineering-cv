@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Momal Rana - CV</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Lato', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ECF0F1;
+    color: #333;
+    line-height: 1.6;
+}
+.resume-container {
+    display: flex;
+    max-width: 900px;
+    margin: 40px auto;
+    background-color: #fff;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    min-height: calc(100vh - 80px);
+    position: relative;
+    overflow: hidden;
+}
+.left-column {
+    width: 36%;
+    background-color: #F2F2F2;
+    color: #555555;
+    position: relative;
+    padding: 0;
+}
+.profile-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 220px;
+    background: linear-gradient(135deg, #2980B9 50%, #F2F2F2 50%);
+    z-index: 1;
+}
+.profile-pic-wrapper {
+    position: absolute;
+    top: 90px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+}
+.profile-pic {
+    width: 140px;
+    height: 160px;
+    border-radius: 50%;
+    border: 6px solid #FFFFFF;
+    display: block;
+    background-color: #ccc;
+    object-fit: cover;
+}
+.left-content {
+    padding: 255px 25px 30px 25px;
+    position: relative;
+    z-index: 0;
+}
+.left-column h1 {
+    color: #2980B9;
+    text-align: center;
+    font-size: 1.9em;
+    margin-bottom: 5px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+.left-column .title {
+    color: #2C3E50;
+    text-align: center;
+    font-size: 1.1em;
+    margin-bottom: 30px;
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.left-column h2 {
+    color: #2C3E50;
+    font-size: 1.1em;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #BDC3C7;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+}
+.left-column .about-me h2 {
+     margin-top: 0;
+}
+.left-column section {
+    margin-bottom: 20px;
+}
+.left-column p, .left-column li {
+    font-size: 0.9em;
+    color: #555555;
+}
+.left-column ul {
+    list-style: none;
+    padding-left: 0;
+}
+.left-column li {
+    margin-bottom: 8px;
+}
+.skills ul { padding-left: 0; }
+.skills li { margin-bottom: 12px; }
+.skills span { display: block; margin-bottom: 5px; font-weight: 400; color: #333; }
+.skill-bar {
+    background-color: #D5D8DC;
+    height: 6px;
+    border-radius: 3px;
+    overflow: hidden;
+}
+.skill-level {
+    background-color: #2980B9;
+    height: 100%;
+    border-radius: 3px;
+}
+.softwares ul, .languages ul { padding-left: 0; list-style: none; }
+.softwares li::before, .languages li::before {
+    content: "•";
+    color: #2980B9;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+    font-weight: bold;
+    margin-right: 5px;
+}
+.softwares li, .languages li { margin-bottom: 6px; padding-left: 1em; }
+.languages .lang-level {
+    font-style: italic;
+    color: #7F8C8D;
+    font-size: 0.9em;
+    margin-left: 5px;
+}
+.contact ul { list-style: none; }
+.contact li { display: flex; align-items: center; margin-bottom: 10px; }
+.contact .icon {
+    color: #2980B9;
+    margin-right: 12px;
+    width: 18px;
+    text-align: center;
+    font-size: 1.1em;
+}
+.reference p {
+    font-style: italic;
+    color: #7F8C8D;
+    font-size: 0.85em;
+}
+.right-column {
+    padding: 40px 35px;
+    width: 64%;
+    background-color: #fff;
+}
+.right-column h2 {
+    color: #2C3E50;
+    font-size: 1.3em;
+    margin-bottom: 25px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #2980B9;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+}
+.right-column section {
+    margin-bottom: 35px;
+}
+.entry {
+    display: flex;
+    margin-bottom: 25px;
+}
+.entry:last-child { margin-bottom: 0; }
+.timeframe {
+    width: 20%;
+    padding-right: 20px;
+    font-size: 0.85em;
+    color: #777777;
+    font-weight: 600;
+    flex-shrink: 0;
+    text-align: left;
+    border-right: 1px solid #DDDDDD;
+    margin-right: 20px;
+    padding-top: 2px;
+}
+.timeframe p { line-height: 1.4; margin-bottom: 2px; }
+.details { width: 80%; }
+.details h3 {
+    font-size: 1.15em;
+    color: #333333;
+    margin-bottom: 4px;
+    font-weight: 700;
+}
+.details h4 {
+    font-size: 1em;
+    color: #2980B9;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+.details p {
+    font-size: 0.95em;
+    color: #555555;
+    margin-bottom: 5px;
+}
+.hobbies h2 { margin-bottom: 20px; }
+.hobby-list { display: flex; justify-content: space-around; flex-wrap: wrap; text-align: center; }
+.hobby-item { margin: 10px 15px; color: #555555; width: 80px; }
+.hobby-item i {
+    display: block;
+    font-size: 2.2em;
+    color: #2980B9;
+    margin-bottom: 8px;
+}
+.hobby-item span { font-size: 0.85em; font-weight: 600; }
+img.profile-pic[src="profile-placeholder.png"] {
+  background-color: #BDC3C7;
+  border: 6px solid #FFFFFF;
+}
+    </style>
+
+</head>
+<body>
+    <div class="resume-container">
+        <div class="left-column">
+            <div class="profile-header">
+                <div class="profile-pic-wrapper">
+                     <img src="profile-placeholder.jpg" alt="Momal Rana" class="profile-pic">
+                </div>
+            </div>
+
+            <div class="left-content">
+                <h1>Momal Rana</h1>
+                <p class="title">Student</p>
+
+                <section class="about-me">
+                    <h2>ABOUT ME</h2>
+                    <p>
+                        I am a passionate and motivated Software Engineering student who takes pride in being responsible, organized, and detail-oriented. I am excited to take the first step into the professional world and gain hands-on experience that will help me grow both personally and technically.
+                    </p>
+                </section>
+
+                <section class="skills">
+                    <h2>SKILLS</h2>
+                    <ul>
+                        <li>
+                            <span>Communication Skills</span>
+                            <div class="skill-bar"><div class="skill-level" style="width: 85%;"></div></div>
+                        </li>
+                        <li>
+                            <span>Management skills</span>
+                            <div class="skill-bar"><div class="skill-level" style="width: 75%;"></div></div>
+                        </li>
+                        <li>
+                            <span>Organization Skills</span>
+                            <div class="skill-bar"><div class="skill-level" style="width: 80%;"></div></div>
+                        </li>
+                         <li>
+                            <span>Time Management</span>
+                            <div class="skill-bar"><div class="skill-level" style="width: 70%;"></div></div>
+                        </li>
+                    </ul>
+                </section>
+
+                 <section class="softwares">
+                    <h2>TOOLS / TECHNOLOGIES</h2>
+                     <ul>
+                         <li>PowerPoint</li>
+                         <li>Word</li>
+                         <li>C++</li>
+                         <li>JAVA</li>
+                     </ul>
+                </section>
+
+                 <section class="languages">
+                    <h2>LANGUAGES</h2>
+                     <ul>
+                         <li>English <span class="lang-level">(Advanced)</span></li>
+                         <li>Urdu <span class="lang-level">(Native)</span></li>
+                     </ul>
+                </section>
+
+                <section class="contact">
+                    <h2>CONTACT</h2>
+                    <ul>
+                        <li><i class="fas fa-phone icon"></i> <span>03350070222</span></li>
+                        <li><i class="fas fa-envelope icon"></i> <span>momalrana198@gmail.com</span></li>
+                        <li><i class="fas fa-map-marker-alt icon"></i> <span>Gulistan e Jauher Block 17, Karachi</span></li>
+                    </ul>
+                </section>
+
+                 <section class="reference">
+                     <h2>REFERENCE</h2>
+                     <p>Available upon request</p>
+                 </section>
+            </div>
+        </div>
+
+        <div class="right-column">
+            <section class="work-experience">
+                <h2>WORK EXPERIENCE</h2>
+                 <div class="entry">
+                    <div class="timeframe">
+                        <p>Present</p>
+                    </div>
+                    <div class="details">
+                        <h3>Seeking First Opportunity</h3>
+                        <h4>N/A</h4>
+                        <p>Motivated Software Engineering student actively seeking internships or entry-level opportunities to put academic knowledge into practice and build real-world experience.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="education">
+                <h2>EDUCATION</h2>
+                <div class="entry">
+                    <div class="timeframe">
+                       <p>2023</p>
+                       <p>Present</p>
+                    </div>
+                    <div class="details">
+                        <h3>Bachelors in Software Engineering</h3>
+                        <h4>IQRA UNIVERSITY</h4>
+                        <p>Currently in 5th Semester. Current CGPA: 3.87</p>
+                    </div>
+                </div>
+                 <div class="entry">
+                    <div class="timeframe">
+                        <p>2022</p>
+                        <p>2023</p>
+                    </div>
+                    <div class="details">
+                        <h3>Intermediate (Pre-Medical)</h3>
+                        <h4>GOVT DEGREE GULSHAN COLLEGE</h4>
+                        <p>Achieved A Grade</p>
+                    </div>
+                </div>
+                 <div class="entry">
+                    <div class="timeframe">
+                        <p>2020</p>
+                        <p>2021</p>
+                    </div>
+                    <div class="details">
+                        <h3>Matric (Biology)</h3>
+                        <h4>The Educators School</h4>
+                        <p>Achieved A1 Grade</p>
+                    </div>
+                </div>
+            </section>
+
+             <section class="hobbies">
+                 <h2>HOBBIES</h2>
+                 <div class="hobby-list">
+                     <div class="hobby-item">
+                         <i class="fas fa-basketball-ball"></i>
+                         <span>Sports</span>
+                     </div>
+                     <div class="hobby-item">
+                         <i class="fas fa-laptop-code"></i>
+                         <span>Programming</span>
+                     </div>
+                     <div class="hobby-item">
+                          <i class="fas fa-book-open"></i>
+                          <span>Reading</span>
+                      </div>
+                     <div class="hobby-item">
+                         <i class="fas fa-gamepad"></i>
+                         <span>Video Gaming</span>
+                     </div>
+                 </div>
+             </section>
+        </div>
+    </div>
+</body>
+</html>
